@@ -6,7 +6,7 @@
 
 | Feature | Local behavior |
 |---|---|
-| Viewer | Uploads a local image into the browser, supports zoom/pan, and normalizes annotations to image coordinates. |
+| Viewer | Loads a local PNG/JPEG/WebP/GIF image (up to 10 MB and 20 megapixels) into the browser, supports zoom/pan, and normalizes annotations to image coordinates. |
 | Regions and crops | Lets you draw a manual region, save its label/notes, export an annotated PNG, or export the selected crop. |
 | Local text | Uses `TextDetector` only when the browser supports it; unsupported or failed OCR remains local and fails safely. |
 | Project files | Exports/imports a versioned JSON project with image data and annotations. |
@@ -14,7 +14,7 @@
 
 ## Local Linux and Windows use
 
-Install **Node.js 22+** and pnpm. This is a portable local application, not a hosted service or native installer, and has no public website URL.
+Install **Node.js 22+** and pnpm. This is a portable local application, not a hosted service or native installer, with a separate hosted synthetic demo.
 
 | Task | Linux / macOS shell | Windows PowerShell or Command Prompt |
 |---|---|---|
@@ -40,7 +40,7 @@ MIT.
 
 ## Live Render Demo
 
-A responsive, synthetic/demo report is available at [https://screen-explainer.onrender.com](https://screen-explainer.onrender.com). The hosted view is read-only and preserves the repository's documented local-first boundaries.
+A responsive, synthetic/demo report is available at [https://screen-explainer.onrender.com](https://screen-explainer.onrender.com). The hosted view serves only bundled synthetic content in memory and never discovers existing report directories. It preserves the repository's documented local-first boundaries.
 
 <!-- render-live-url:https://screen-explainer.onrender.com -->
 
